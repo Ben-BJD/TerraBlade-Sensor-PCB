@@ -2,6 +2,7 @@
 
 ---
 - [TerraBlade - Modular Soil Scout (Software)](https://github.com/Ben-BJD/TerraBlade-Software-PIO)
+- [TerraBlade - Modular Soil Scout (Enclosure)](https://github.com/Ben-BJD/TerraBlade-Enclosure)
 ---
 
 [![Watch the Tutorial](https://img.shields.io/badge/Watch-YouTube_Tutorial-red?style=for-the-badge&logo=youtube)](https://youtu.be/hPaEr1QOUNo) [![Read the Article](https://img.shields.io/badge/Read-Website_Article-blue?style=for-the-badge&logo=firefox)](https://bj-dehaan-solutions.com.au/articles/arduino-esp32-iot/from-breadboard-to-product-designing-a-low-power-iot-capacitive-soil-sensor-part-1)
